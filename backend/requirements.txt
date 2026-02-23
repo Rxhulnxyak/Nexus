@@ -1,0 +1,13 @@
+django>=5.0
+djangorestframework
+djangorestframework-simplejwt
+django-cors-headers
+psycopg2-binary
+python-dotenv
+celery
+redis
+Pillow
+weasyprint
+django-filter
+openai
+google-generativeai
